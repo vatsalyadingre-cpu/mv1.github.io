@@ -1,0 +1,46 @@
+.container {
+width: 50%;
+height: 506px;
+margin: 20px auto;
+border: 2px dashed black;
+}
+
+.div1 {
+position: relative;
+background: rgba(217,166,121,0.8);
+height: 150px;
+padding: 15px;
+margin-bottom: 30px;
+border: 2px dashed green;
+}
+
+.div2 {
+position: absolute;
+right: 80px;
+top: 30px;
+width: 300px;
+background: rgba(217,166,121,0.85);
+height: 450px;
+padding: 10px;
+border: 2px dashed red;
+}
+
+
+.div3 {
+position: relative;
+background: rgba(217,166,121,0.8);
+height: 200px;
+padding: 15px;
+border: 2px dashed green;
+}
+
+.div4 {
+position: absolute;
+left: 120px;
+bottom: -40px;
+width: 350px;
+background: rgba(217,166,121,0.85);
+height: 90px;
+padding: 10px;
+border: 2px dashed blue;
+}
